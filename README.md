@@ -4,7 +4,7 @@
 
 [![Build](https://github.com/persianelectronic/PersianStudio/actions/workflows/build.yml/badge.svg)](https://github.com/persianelectronic/PersianStudio/actions/workflows/build.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![LVGL](https://img.shields.io/badge/LVGL-8.x%20%7C%209.x-green.svg)](https://lvgl.io)
+[![LVGL](https://img.shields.io/badge/LVGL-9.5%20%7C%209.6-green.svg)](https://lvgl.io)
 
 [English](#english) · [فارسی](#فارسی)
 
