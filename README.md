@@ -4,7 +4,6 @@
 
 [![Build](https://github.com/persianelectronic/PersianStudio/actions/workflows/build.yml/badge.svg)](https://github.com/persianelectronic/PersianStudio/actions/workflows/build.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Flutter](https://img.shields.io/badge/Flutter-3.27-blue.svg)](https://flutter.dev)
 [![LVGL](https://img.shields.io/badge/LVGL-8.x%20%7C%209.x-green.svg)](https://lvgl.io)
 
 [English](#english) · [فارسی](#فارسی)
