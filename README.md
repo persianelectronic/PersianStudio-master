@@ -116,32 +116,7 @@ Issues and pull requests are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 `example/main.cpp` در خروجی یک اسکچ آماتوری کامل برای SSD1306 از طریق I²C است؛ راننده را برای نمایشگرهای دیگر تغییر دهید.
 
-### دانلوی ویندوز
-
-بستهٔ آمادهٔ ویندوز ۶۴ بیتی را از [PersianStudio-Windows-x64.zip](distribution/PersianStudio-Windows-x64.zip) دریافت و استخراج کنید؛ سپس `persian_studio.exe` را اجرا کنید. فایل اجرایی برای اجرا به فایل‌های همراه و پوشهٔ `data` نیاز دارد؛ همهٔ محتویات بسته را کنار هم نگه دارید. راهنمای [نصب، استفاده و رفع اشکال](distribution/windows/README.md) جزئیات بیشتری دارد.
-
-### پوشهٔ پروژه
-
-```
-lib/
-├── main.dart, app.dart          # bootstrap, theme
-├── assistant/                   # assistant helpers
-├── l10n/                       # English/Persian strings
-├── models/                      # Project, UiScreen, UiWidget, DisplayProfile
-├── render/                      # 1-bit rasterizer + preview font
-├── services/                    # code generator, project IO, image converter, LVGL manager
-├── state/                       # EditorState (undo/redo), AppSettings
-└── ui/                          # editor shell, canvas, panels, dialogs
-test/                            # unit + widget tests
-.github/workflows/build.yml      # CI: analyze, test, Windows build
-```
-
-### نقشه راه
-
-مبدا فایل [TODO.md](TODO.md) آمده است. رابط کاربری به انگلیسی و فارسی (تنظیمات → زبان رابط کاربری) در دسترس است. هنوز پیش: دستیارهای ماشین حسگر (swipe)، حرکت‌های opacity و rotation، و تایمر keyframe.
 
 ---
 
-## License
 
-MIT © 2026 PEPOYA — see [LICENSE](LICENSE).
