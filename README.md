@@ -1,6 +1,5 @@
 # PersianStudio
 
-**A free, open-source LVGL GUI designer for monochrome displays** — SSD1306, Nokia 5110, ST7565/ST7567 and more.
 
 [![Build](https://github.com/persianelectronic/PersianStudio/actions/workflows/build.yml/badge.svg)](https://github.com/persianelectronic/PersianStudio/actions/workflows/build.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
