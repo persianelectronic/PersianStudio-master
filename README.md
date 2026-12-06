@@ -1,6 +1,8 @@
-ersianStudio
+
+<img width="1280" height="760" alt="image" src="https://github.com/user-attachments/assets/4a642754-5a08-407b-bc4e-0ef34a5578e0" />
+
 <p dir="rtl" align="right">
-<strong>طراح گرافیکی رابط کاربری برای نمایشگرهای جاسازی‌شده مبتنی بر <bdi dir="ltr">LVGL</bdi></strong>
+
 </p><p dir="rtl" align="right">
 <strong>PersianStudio</strong> یک برنامه‌ی دسکتاپ برای طراحی گرافیکی رابط کاربری نمایشگرهای کوچک جاسازی‌شده است. با آن می‌توانید رابط کاربری را به‌صورت پیکسلی طراحی کنید، فونت‌ها و تصاویر را مدیریت کنید، انیمیشن و رویداد بسازید و کد آماده‌ی استفاده برای <bdi dir="ltr">LVGL 9.5</bdi> و <bdi dir="ltr">LVGL 9.6</bdi> دریافت کنید.
 </p><p dir="rtl" align="right">
