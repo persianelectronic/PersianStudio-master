@@ -60,29 +60,6 @@ requirements, detailed instructions, and troubleshooting.
 The editor UI is available in English and Persian (Settings → Interface
 language).
 
-### Project layout
-
-```
-lib/
-├── main.dart, app.dart          # bootstrap, theme
-├── assistant/                   # assistant helpers
-├── l10n/                       # English/Persian strings
-├── models/                      # Project, UiScreen, UiWidget, DisplayProfile
-├── render/                      # 1-bit rasterizer + preview font
-├── services/                    # code generator, project IO, image converter, LVGL manager
-├── state/                       # EditorState (undo/redo), AppSettings
-└── ui/                          # editor shell, canvas, panels, dialogs
-test/                            # unit + widget tests
-.github/workflows/build.yml      # CI: analyze, test, Windows build
-```
-
-### Roadmap
-
-See [TODO.md](TODO.md). The editor UI is available in English and Persian (Settings → Interface language). Still ahead: swipe gestures, opacity and rotation motions, and a keyframe timeline.
-
-### Contributing
-
-Issues and pull requests are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
