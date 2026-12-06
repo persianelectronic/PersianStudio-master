@@ -48,19 +48,6 @@ Every push to `main` and every tag `v*` runs the analyze/test jobs and the Windo
 
 `example/main.cpp` in the export is a complete Arduino sketch for an SSD1306 over I²C; swap the driver class for other supported boards.
 
-### Windows application
-
-Download the ready-to-run Windows x64 package:
-[PersianStudio-Windows-x64.zip](distribution/PersianStudio-Windows-x64.zip).
-Extract the complete archive, then open `persian_studio.exe`. The executable
-requires the bundled runtime files and must stay beside them. See the
-[Windows installation and usage guide](distribution/windows/README.md) for
-requirements, detailed instructions, and troubleshooting.
-
-The editor UI is available in English and Persian (Settings → Interface
-language).
-
-
 ---
 
 ## فارسی
