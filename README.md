@@ -15,7 +15,7 @@ PersianStudio محیطی یکپارچه برای طراحی، پیش‌نمای�
 <li>بوم طراحی پیکسلی با بزرگ‌نمایی از ۰٫۲۵ تا ۲۴ برابر، شبکه و قابلیت چسبندگی (<bdi dir="ltr">Snap</bdi>).</li>
 <li>پشتیبانی از بیش از ۴۰ نوع ویجت <bdi dir="ltr">LVGL 9.5/9.6</bdi>.</li>
 <li>بیش از ۲۰ پروفایل نمایشگر آماده و امکان تعریف ابعاد سفارشی.</li>
-<li>پشتیبانی از بوردهای <bdi dir="ltr">ESP32</bdi>، <bdi dir="ltr">STM32F746G-DISCO</bdi> و <bdi dir="ltr">MODERA</bdi>.</li>
+<li>پشتیبانی از بوردهای <bdi dir="ltr">ESP32</bdi>، <bdi dir="ltr">STM32</bdi> و <bdi dir="ltr">MODERA</bdi> <bdi dir="ltr">LEOPARD</bdi>.</li>
 <li>تبدیل فونت‌های <bdi dir="ltr">TTF</bdi>، <bdi dir="ltr">OTF</bdi> و <bdi dir="ltr">WOFF</bdi> به فونت <bdi dir="ltr">LVGL</bdi> با پشتیبانی از فارسی و لاتین.</li>
 <li>تبدیل تصویر به بیت‌مپ‌های <bdi dir="ltr">LVGL</bdi> برای نمایشگرهای مونوکروم و رنگی.</li>
 <li>کارگاه طراحی انیمیشن با خروجی کد <bdi dir="ltr">LVGL</bdi>.</li>
