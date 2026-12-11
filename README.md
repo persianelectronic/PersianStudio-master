@@ -106,7 +106,7 @@ PersianStudio محیطی یکپارچه برای طراحی، پیش‌نمای�
 <li>تم تیره، روشن و هماهنگ با سیستم؛ رابط فارسی و انگلیسی.</li>
 <li>مدیریت نسخه‌های <bdi dir="ltr">LVGL</bdi> و بررسی به‌روزرسانی برنامه.</li>
 </ul><h3 dir="rtl" align="right">دورهٔ آزمایشی و لایسنس</h3><p dir="rtl" align="right">
-با نخستین نصب، دورهٔ آزمایشی ۱۴ روزه آغاز می‌شود. در این دوره خروجی کد فقط برای نمایشگر <bdi dir="ltr">SSD1306 128x64</bdi> در دسترس است. پس از پایان دوره، باز کردن، ویرایش و ذخیرهٔ پروژه‌ها همچنان ممکن است، اما خروجی کد تا فعال‌سازی لایسنس از مسیر «راهنما ← فعال‌سازی لایسنس…» برای همهٔ نمایشگرها غیرفعال می‌شود. فعال‌سازی آفلاین است و به حساب کاربری نیاز ندارد. متن کامل شرایط در <a href="EULA.md">EULA.md</a> (انگلیسی) و <a href="EULA.fa.md">EULA.fa.md</a> (فارسی) آمده است.
+با نخستین نصب، دورهٔ آزمایشی ۱۴ روزه آغاز می‌شود. در این دوره خروجی کد فقط برای نمایشگر <bdi dir="ltr">SSD1306 128x64</bdi> در دسترس است. پس از پایان دوره، باز کردن، ویرایش و ذخیرهٔ پروژه‌ها همچنان ممکن است، اما خروجی کد تا فعال‌سازی لایسنس از مسیر «راهنما ← فعال‌سازی لایسنس…» برای همهٔ نمایشگرها غیرفعال می‌شود. فعال‌سازی آفلاین است و به حساب کاربری نیاز ندارد. متن کامل شرایط در <a href="EULA.md">EULA.md</a> آمده است.
 </p><h2 dir="rtl" align="right">شروع سریع</h2><ol dir="rtl" align="right">
 <li>برنامه را اجرا کرده و ساخت پروژه‌ی جدید را انتخاب کنید.</li>
 <li>بورد یا ماژول هدف را انتخاب کنید.</li>
@@ -186,8 +186,7 @@ trial ends the editor keeps working in limited mode: opening, editing and
 saving projects remains available, but code export is disabled for every
 display until a license is activated from **Help → License activation…**.
 Licensing is offline and does not require an account. The full terms are in
-[EULA.md](EULA.md) (English, authoritative) and [EULA.fa.md](EULA.fa.md)
-(Persian translation).
+[EULA.md](EULA.md) (English, authoritative).
 
 ### Quick Start
 
