@@ -160,9 +160,8 @@ law of your habitual residence.
 
 ## 15. Language
 
-This English text is the authoritative version. The Persian translation in
-`EULA.fa.md` is provided for convenience; if the two conflict, the English
-version prevails.
+This agreement is written and executed in English. The English text is the
+authoritative version.
 
 ## 16. Contact
 
